@@ -1,16 +1,56 @@
-## Hi there 👋
+# Rostislav Smirnov
 
-<!--
-**rostdevpy/rostdevpy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Developer | Backend & Automation**
 
-Here are some ideas to get you started:
+I'm an IT student focused on backend development,
+web applications and automation with Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- **Languages:** Python, SQL, HTML, CSS, JavaScript
+- **Backend:** Django, Django ORM, SQLite
+- **Integrations:** Telegram API, Google Sheets API, SMTP
+- **Tools:** Git, GitHub, GitHub Actions, Ruff
+- **Testing:** Django TestCase, unittest
+
+## Featured Projects
+
+### NOCEIL
+
+A workout tracking web application built with Django.
+
+- Workout management and exercise tracking
+- Personal records and progress analytics
+- User authentication and email verification
+- Responsive desktop and mobile interface
+- 51 passing automated tests
+
+**Status:** Active development  
+**Source code:** Private
+
+[Development journal](https://t.me/noceil_dev)
+
+### Telegram Typo Reporter Bot
+
+Telegram bot for collecting reports and automatically
+saving structured data to Google Sheets.
+
+[View repository](https://github.com/rostdevpy/telegram-typo-reporter-bot)
+
+### Python Task Manager
+
+Console-based task management application with SQLite.
+
+[View repository](https://github.com/rostdevpy/python-task-manager)
+
+## Learning Roadmap
+
+- Advanced backend development
+- REST API development
+- PostgreSQL
+- Docker and deployment
+- Cybersecurity
+
+## Portfolio
+
+[Projects and certificates](https://github.com/rostdevpy/portfolio)
